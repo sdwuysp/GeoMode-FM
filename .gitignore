@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Large datasets, raw recordings, and binary checkpoints (regenerated via reproduce_all.sh)
+data/
+results/runs/
+results/pretrain/
+results/figures/
+results/tables/
+*.pt
+*.pth
+*.npz
+*.edf
+*.set
+*.fdt
+
+# Logs & temporary files
+*.log
+logs_*.txt
+.DS_Store
+.env
+*.bat

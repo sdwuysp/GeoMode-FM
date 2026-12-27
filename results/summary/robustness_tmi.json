@@ -1,0 +1,78 @@
+{
+  "dropout": {
+    "0.0": {
+      "geomode_v4_auroc_mean": 0.8676435130648039,
+      "geomode_v4_auroc_sd": 0.0,
+      "eegnet_auroc_mean": 0.8728928568968247,
+      "eegnet_auroc_sd": 0.0
+    },
+    "0.1": {
+      "geomode_v4_auroc_mean": 0.866447140301688,
+      "geomode_v4_auroc_sd": 0.0011171403523126495,
+      "eegnet_auroc_mean": 0.8677680873880266,
+      "eegnet_auroc_sd": 0.0019469176963945497
+    },
+    "0.25": {
+      "geomode_v4_auroc_mean": 0.8656124349285736,
+      "geomode_v4_auroc_sd": 0.0034611824019200282,
+      "eegnet_auroc_mean": 0.856740676444316,
+      "eegnet_auroc_sd": 0.005413982925141681
+    },
+    "0.5": {
+      "geomode_v4_auroc_mean": 0.8584115223786003,
+      "geomode_v4_auroc_sd": 0.005598600299530621,
+      "eegnet_auroc_mean": 0.8463608223512743,
+      "eegnet_auroc_sd": 0.00388098636250706
+    }
+  },
+  "noise_snr": {
+    "None": {
+      "geomode_v4_auroc": 0.8676435130648039,
+      "geomode_v4_bacc": 0.7874015748031495,
+      "eegnet_auroc": 0.8728928568968247,
+      "eegnet_bacc": 0.7979002624671916
+    },
+    "15.0": {
+      "geomode_v4_auroc": 0.8678157356314712,
+      "geomode_v4_bacc": 0.7834645669291339,
+      "eegnet_auroc": 0.8725019116704901,
+      "eegnet_bacc": 0.7965879265091863
+    },
+    "10.0": {
+      "geomode_v4_auroc": 0.8675952907461371,
+      "geomode_v4_bacc": 0.7906824146981627,
+      "eegnet_auroc": 0.8728403290139914,
+      "eegnet_bacc": 0.7965879265091864
+    },
+    "5.0": {
+      "geomode_v4_auroc": 0.8660935099647977,
+      "geomode_v4_bacc": 0.7821522309711286,
+      "eegnet_auroc": 0.869537961298145,
+      "eegnet_bacc": 0.7939632545931758
+    },
+    "0.0": {
+      "geomode_v4_auroc": 0.8588171065231018,
+      "geomode_v4_bacc": 0.7782152230971129,
+      "eegnet_auroc": 0.8671268453648018,
+      "eegnet_bacc": 0.7847769028871391
+    }
+  },
+  "electrode_jitter": {
+    "0.0": {
+      "geomode_v4_auroc_mean": 0.8676435130648039,
+      "geomode_v4_auroc_sd": 0.0
+    },
+    "3.0": {
+      "geomode_v4_auroc_mean": 0.8652329712066832,
+      "geomode_v4_auroc_sd": 0.0018503289564241363
+    },
+    "5.0": {
+      "geomode_v4_auroc_mean": 0.8622299837192265,
+      "geomode_v4_auroc_sd": 0.005439991813995674
+    },
+    "10.0": {
+      "geomode_v4_auroc_mean": 0.8509672019344038,
+      "geomode_v4_auroc_sd": 0.00704519993043102
+    }
+  }
+}
